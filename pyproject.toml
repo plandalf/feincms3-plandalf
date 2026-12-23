@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feincms3-plandalf"
+version = "1.0.0"
+description = "Plandalf Buy buttons, inline Checkouts and Deadline timers"
+authors = [{name = "Plandalf"}]
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["feincms3>=7.8,<8", "Django>=5.2,<6.2", "django-content-editor>=11,<12"]
+
+[project.urls]
+Homepage = "https://github.com/plandalf/feincms3-plandalf"
+
+
+[tool.setuptools.packages.find]
+include = ["feincms3_plandalf*"]
+
+[tool.setuptools.package-data]
+feincms3_plandalf = ["logo.png", "templates/**/*.html","static/**/*.js"]
